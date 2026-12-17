@@ -102,6 +102,20 @@ const REPO_HOST = "github.com/shaohui-jin";
  */
 export const homeProjects: HomeProject[] = [
   {
+    name: "toolset",
+    desc: "Windows 桌面开发工具集：端口、Node 版本、npm 源、磁盘清理、项目脚本，一个窗口搞定",
+    href: `${REPO}/toolset`,
+    host: REPO_HOST,
+    accent: "#22d3ee",
+    action: "源码",
+    repo: "toolset",
+    hasReadme: true,
+    icon:
+      '<rect x="3" y="4" width="18" height="16" rx="2.5"/>' +
+      '<path d="M3 9h18"/>' +
+      '<circle cx="6.5" cy="6.5" r=".9" fill="currentColor" stroke="none"/>',
+  },
+  {
     name: "git-cockpit",
     desc: "用 MCP 让 Agent 安全操作 Git：合并预演、分支矩阵、写操作先 dry-run",
     href: `${REPO}/git-cockpit`,
@@ -170,6 +184,21 @@ export const homeProjects: HomeProject[] = [
       '<rect x="2" y="6" width="20" height="12" rx="4"/>' +
       '<line x1="6" y1="12" x2="10" y2="12"/><line x1="8" y1="10" x2="8" y2="14"/>' +
       '<line x1="15" y1="12" x2="15.01" y2="12"/><line x1="18" y1="10" x2="18.01" y2="10"/>',
+  },
+  {
+    name: "digimon-adventure",
+    desc: "数码宝贝图鉴与进化图：1381 只数码兽、18793 条进化关系，按等级浏览、展开进化链",
+    href: `${REPO}/digimon-adventure`,
+    host: REPO_HOST,
+    accent: "#f6a623",
+    action: "源码",
+    repo: "digimon-adventure",
+    hasReadme: true,
+    demo: "https://shaohui-jin.github.io/digimon-adventure/",
+    icon:
+      '<circle cx="12" cy="12" r="8"/>' +
+      '<path d="M12 7.5v9M7.5 12h9"/>' +
+      '<circle cx="12" cy="12" r="2.2" fill="currentColor" stroke="none"/>',
   },
   {
     name: "comp-insight",
